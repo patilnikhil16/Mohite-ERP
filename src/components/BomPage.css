@@ -1,0 +1,143 @@
+.bom-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bom-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--bd);
+}
+
+.bom-page__title {
+  font-family: var(--ff1);
+  font-size: 24px;
+  color: var(--t1);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.bom-page__subtitle {
+  color: var(--t3);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.bom-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.bom-kpi {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.bom-kpi-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.bom-kpi-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.bom-kpi-val {
+  font-family: var(--ff1);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--t1);
+  line-height: 1;
+}
+
+.bom-kpi-lbl {
+  font-size: 12px;
+  color: var(--t3);
+  margin-top: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bom-list-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.bom-list-title {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--bd);
+  font-family: var(--ff1);
+  color: var(--t1);
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bom-selector {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--bd);
+  align-items: center;
+}
+
+.bom-selector select {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--ff1);
+  outline: none;
+  min-width: 250px;
+}
+
+.part-number {
+  font-family: monospace;
+  font-weight: 700;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.ref-des {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: bold;
+}
+
+.bom-action-btn {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bom-action-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}

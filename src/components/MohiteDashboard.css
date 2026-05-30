@@ -1,0 +1,155 @@
+.mohite-body {
+  display: flex;
+  height: 100vh;
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Sidebar */
+.mohite-sidebar {
+  width: 250px;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+.mohite-sidebar img {
+  width: 180px;
+  margin-bottom: 30px;
+}
+
+.mohite-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mohite-sidebar ul li {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.mohite-sidebar ul li:hover {
+  background: #1e293b;
+}
+
+.mohite-sidebar ul li.active {
+  background: #3b82f6;
+}
+
+/* Main */
+.mohite-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.mohite-navbar {
+  height: 70px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.mohite-navbar h3 {
+  margin: 0;
+  color: #0f172a;
+}
+
+/* User Profile */
+.mohite-user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mohite-user-circle {
+  width: 35px;
+  height: 35px;
+  background: #1e293b;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* Content */
+.mohite-content {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* KPI Cards */
+.mohite-kpi-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.mohite-card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.mohite-card h4 {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.mohite-card h2 {
+  margin-top: 10px;
+  margin-bottom: 0;
+  color: #0f172a;
+}
+
+/* Section */
+.mohite-section {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.mohite-section h4 {
+  margin: 0 0 15px 0;
+  color: #0f172a;
+}
+
+.mohite-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.mohite-table th, .mohite-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.mohite-table th {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.mohite-table tr:last-child td {
+  border-bottom: none;
+}
+
+.mohite-status-progress { color: #f59e0b; font-weight: bold; }
+.mohite-status-ready { color: #10b981; font-weight: bold; }
+.mohite-status-hold { color: #ef4444; font-weight: bold; }

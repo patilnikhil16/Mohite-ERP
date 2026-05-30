@@ -1,0 +1,43 @@
+.order-status__body {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.order-status__donut {
+  flex-shrink: 0;
+  transform: rotate(-90deg);
+}
+
+.order-status__legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.order-status__legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.order-status__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.order-status__name {
+  font-size: 12px;
+  color: var(--t3);
+  flex: 1;
+}
+
+.order-status__pct {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--t1);
+  font-family: var(--ff1);
+}

@@ -1,0 +1,103 @@
+.machine-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.machine-table th {
+  text-align: left;
+  padding: 7px 10px;
+  color: var(--t4);
+  font-weight: 600;
+  font-size: 10.5px;
+  border-bottom: 1.5px solid var(--bdl);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  font-family: var(--ff1);
+  white-space: nowrap;
+}
+
+.machine-table tbody tr {
+  transition: background 0.12s;
+}
+
+.machine-table tbody tr:hover { background: #f8fafc; }
+
+.machine-table td {
+  padding: 9px 10px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--bdl);
+}
+
+.machine-table__name {
+  font-weight: 700;
+  color: var(--t1);
+  font-family: var(--ff1);
+}
+
+/* Status Badges */
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.badge--run  { background: #d1fae5; color: #065f46; }
+.badge--idle { background: #fef3c7; color: #92400e; }
+.badge--down { background: #fee2e2; color: #991b1b; }
+
+/* Utilization bar */
+.machine-table__util {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.machine-table__util-bg {
+  flex: 1;
+  height: 5px;
+  background: var(--bd);
+  border-radius: 999px;
+  overflow: hidden;
+  min-width: 50px;
+}
+
+.machine-table__util-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--blue);
+  transition: width 0.5s ease;
+}
+
+.machine-table__util-fill--danger { background: var(--red); }
+
+.machine-table__util-pct {
+  font-size: 11px;
+  color: var(--t3);
+  width: 30px;
+  text-align: right;
+}
+
+.machine-table__operator { color: var(--t2); }
+
+.machine-table__issue-badge {
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.machine-table__no-issue { color: var(--t4); }
+.machine-table__arrow    { color: var(--t4); font-size: 14px; }
+
+.machine-table__footer {
+  font-size: 11px;
+  color: var(--t4);
+  margin-top: 10px;
+  padding-top: 6px;
+  border-top: 1px solid var(--bdl);
+}

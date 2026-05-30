@@ -1,0 +1,48 @@
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.stat-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 13px 15px;
+  border: 1.5px solid var(--bd);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--sh);
+  transition: transform 0.15s, box-shadow 0.15s;
+  animation: fadeUp 0.4s ease both;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.09);
+}
+
+.stat-card--red   { border-color: var(--red);   }
+.stat-card--green { border-color: var(--green); }
+.stat-card--amber { border-color: var(--amber); }
+
+.stat-card__icon  { font-size: 22px; flex-shrink: 0; }
+
+.stat-card__value {
+  font-family: var(--ff1);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--t1);
+  line-height: 1;
+}
+
+.stat-card--red   .stat-card__value { color: var(--red);   }
+.stat-card--green .stat-card__value { color: var(--green); }
+.stat-card--amber .stat-card__value { color: var(--amber); }
+
+.stat-card__label {
+  font-size: 11px;
+  color: var(--t3);
+  font-weight: 500;
+  margin-top: 2px;
+}

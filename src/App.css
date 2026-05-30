@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f8fafc;
+  --card: rgba(255, 255, 255, 0.75);
+  --card-solid: #ffffff;
+  --side: #0f172a;
+  --side-glow: rgba(59, 130, 246, 0.15);
+  --blue: #2563eb;
+  --blue-l: #60a5fa;
+  --green: #059669;
+  --amber: #d97706;
+  --red: #dc2626;
+  --indigo: #4f46e5;
+  --purple: #7c3aed;
+  --t1: #0f172a;
+  --t2: #334155;
+  --t3: #64748b;
+  --t4: #94a3b8;
+  --bd: rgba(226, 232, 240, 0.7);
+  --bdl: #f1f5f9;
+  --ff1: 'IBM Plex Sans', sans-serif;
+  --ff2: 'DM Sans', sans-serif;
+  --sh: 0 12px 32px -8px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(15, 23, 42, 0.04);
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--ff2);
+  background: radial-gradient(circle at 15% 50%, rgba(99, 102, 241, 0.05), transparent 40%),
+              radial-gradient(circle at 85% 30%, rgba(59, 130, 246, 0.08), transparent 40%),
+              var(--bg);
+  background-attachment: fixed;
+  color: var(--t2);
+  overflow: hidden;
+}
+
+button {
+  font-family: var(--ff2);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}

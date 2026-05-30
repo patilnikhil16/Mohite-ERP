@@ -1,0 +1,131 @@
+.dispatch-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dispatch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--bd);
+}
+
+.dispatch-page__title {
+  font-family: var(--ff1);
+  font-size: 24px;
+  color: var(--t1);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.dispatch-page__subtitle {
+  color: var(--t3);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.dispatch-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.dispatch-kpi {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.dispatch-kpi-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.dispatch-kpi-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.dispatch-kpi-val {
+  font-family: var(--ff1);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--t1);
+  line-height: 1;
+}
+
+.dispatch-kpi-lbl {
+  font-size: 12px;
+  color: var(--t3);
+  margin-top: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dispatch-list-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.dispatch-list-title {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--bd);
+  font-family: var(--ff1);
+  color: var(--t1);
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge-partner {
+  background: #f8fafc;
+  color: #334155;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tracking-mono {
+  font-family: monospace;
+  font-size: 13px;
+  color: #64748b;
+  letter-spacing: 0.5px;
+}
+
+.dispatch-action-btn {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dispatch-action-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
